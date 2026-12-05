@@ -1,48 +1,37 @@
 <script lang="ts">
 	import '$lib/styles/global.css';
 	import favicon from '$lib/assets/favicon.svg';
-	import OutsideLink from '$lib/assets/icons/OutsideLink.svelte';
-	import Hamburger from '$lib/assets/icons/Hamburger.svelte';
-
-	function log(message: string) {
-		console.log(message);
-	}
-	let isOpen = $state(false);
+	import NavMenuItem from './Navbar/NavMenuItem.svelte';
 </script>
 
-<nav class="sticky top-0 z-50 flex bg-[#f5f5f5]">
-	<div class="flex w-full items-center justify-between px-4 py-4 md:px-8">
-		<a class="flex items-center gap-2 font-display text-lg font-bold" href="/"
+<nav class="sticky top-0 z-50 flex flex-col items-center justify-center bg-white font-sans">
+	<div class="flex w-full max-w-md items-center justify-between gap-12 px-4 pt-4 pb-3 sm:px-8">
+		<a class="flex items-center gap-2 font-medium" href="/"
 			><img alt="My App Logo" class="logo h-4 w-4" src={favicon} />teruyuki</a
 		>
-		<button
-			class="md:hidden"
-			onclick={() => {
-				isOpen = !isOpen;
-				log(isOpen ? 'Menu opened' : 'Menu closed');
-			}}
-		>
-			<Hamburger />
-		</button>
 
-		<div class="hidden items-center gap-6 md:flex">
-			<a class="logo" href="/">stories</a>
+		<!-- <div class="hidden items-center gap-4 text-sm sm:flex">
+			<a class="flex" href="/">stories</a>
 			<a class="nav-link" href="/about">works</a>
-			<a class="nav-link" href="/contact">me</a>
-			<a class="nav-link flex items-center gap-1" href="/contact"
-				>github<OutsideLink color="#2f2f2f" /></a
-			>
-			<a class="nav-link flex items-center gap-1" href="/contact"
-				>linkedIn<OutsideLink color="#2f2f2f" /></a
-			>
+			<a class="nav-link" href="/about">journals</a>
+			<a class="nav-link" href="/contact">contact</a>
+		</div> -->
+	</div>
+	<div class="relative w-full max-w-md overflow-hidden pb-2 pl-2 text-sm sm:pr-8 sm:pb-2 sm:pl-6">
+		<div class="flex w-full max-w-md scrollbar-none items-center justify-start overflow-x-auto">
+			<a class="nav-menu-items" href="/">🪷 newyear</a>
+			<NavMenuItem href="/hello">helloooo</NavMenuItem>
+			<a class="nav-menu-items" href="/">blogs</a>
+			<a class="nav-menu-items" href="/">newyear</a>
+			<a class="nav-menu-items" href="/">newyear</a>
+			<a class="nav-menu-items" href="/">newyear</a>
+			<a class="nav-menu-items" href="/">newyear</a>
+			<a class="nav-menu-items" href="/">newyear</a>
+			<a class="nav-menu-items" href="/">newyear</a>
+			<a class="nav-menu-items" href="/">newyear</a>
 		</div>
+		<div
+			class="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-white to-transparent"
+		></div>
 	</div>
 </nav>
-
-{#if isOpen}
-	<div class="min-h-screen">
-		<a href="/" class="nav-link">stories</a>
-		<a href="/about" class="nav-link">works</a>
-		<a href="/contact" class="nav-link">me</a>
-	</div>
-{/if}
