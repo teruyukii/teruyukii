@@ -11,6 +11,6 @@
 
 @layer components {
 	.nav-menu-items {
-		@apply flex shrink-0 rounded-lg px-2 pt-1 pb-1.5 duration-200 hover:bg-stone-100;
+		@apply flex shrink-0 rounded-lg px-2 pt-1 pb-1.5 duration-200 hover:bg-gray-700/5;
 	}
 }

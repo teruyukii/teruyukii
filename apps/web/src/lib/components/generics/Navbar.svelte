@@ -19,16 +19,11 @@
 	</div>
 	<div class="relative w-full max-w-md overflow-hidden pb-2 pl-2 text-sm sm:pr-8 sm:pb-2 sm:pl-6">
 		<div class="flex w-full max-w-md scrollbar-none items-center justify-start overflow-x-auto">
-			<a class="nav-menu-items" href="/">🪷 newyear</a>
-			<NavMenuItem href="/hello">helloooo</NavMenuItem>
-			<a class="nav-menu-items" href="/">blogs</a>
-			<a class="nav-menu-items" href="/">newyear</a>
-			<a class="nav-menu-items" href="/">newyear</a>
-			<a class="nav-menu-items" href="/">newyear</a>
-			<a class="nav-menu-items" href="/">newyear</a>
-			<a class="nav-menu-items" href="/">newyear</a>
-			<a class="nav-menu-items" href="/">newyear</a>
-			<a class="nav-menu-items" href="/">newyear</a>
+			<NavMenuItem href="/hello">New year</NavMenuItem>
+			<NavMenuItem href="/hello">journals</NavMenuItem>
+			<NavMenuItem href="/hello">memo</NavMenuItem>
+			<NavMenuItem href="/hello">photos</NavMenuItem>
+			<NavMenuItem href="/hello">about me</NavMenuItem>
 		</div>
 		<div
 			class="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-white to-transparent"
