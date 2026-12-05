@@ -70,12 +70,82 @@
 				web development and programming. I enjoy sharing my knowledge and helping others solve
 				problems they encounter in their projects.
 			</p>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
 		</div>
 	{/if}
 
 	{#if activeTab === 'contribution'}
 		<div id="contribution" class="tabcontent">
 			<h1>Contribution</h1>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
+			<p>
+				I have contributed to several open-source projects, including SvelteKit, where I have
+				submitted bug fixes and feature enhancements. I also maintain a few personal projects on
+				GitHub, which are available for public use and collaboration.
+			</p>
+			<p>
+				In addition to coding, I actively participate in online forums and communities related to
+				web development and programming. I enjoy sharing my knowledge and helping others solve
+				problems they encounter in their projects.
+			</p>
 			<p>
 				I have contributed to several open-source projects, including SvelteKit, where I have
 				submitted bug fixes and feature enhancements. I also maintain a few personal projects on

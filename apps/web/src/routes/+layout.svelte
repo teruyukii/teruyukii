@@ -12,10 +12,25 @@
 	<meta content="Hello, it's Teru (Teruyuki Saito)" name="description" />
 </svelte:head>
 {#if env.PUBLIC_MAINTENANCE_PAGE === 'true'}
-	<div class="flex min-h-screen flex-col items-center justify-center p-4 text-center">
-		<img src={favicon} alt="Favicon" class="mb-4 h-16 w-16" />
-		<h1>Maintenance Mode</h1>
-		<p>We are currently performing maintenance on our site. Please check back soon.</p>
+	<div class="flex min-h-dvh flex-col font-sans">
+		<main class="grid flex-1 place-items-center p-6">
+			<div class="flex flex-col items-center">
+				<img src={favicon} alt="Witthayu Logo" class="mb-2 h-8 w-auto" />
+				<h2 class="font-semibold">Teruyuki Saito</h2>
+				<p class="text-sm">Software Developer</p>
+			</div>
+		</main>
+
+		<footer class="flex flex-col items-center justify-center gap-1 p-4 text-sm sm:flex-row">
+			<div class="flex gap-1">
+				<p>Mail:</p>
+				<a href="mailto:contact@teruyuki.co" class="underline">contact@teruyuki.co</a>
+			</div>
+			<div class="flex gap-1">
+				<p>Github:</p>
+				<a href="https://github.com/teruyukii" class="underline">@teruyukii</a>
+			</div>
+		</footer>
 	</div>
 {:else}
 	<Navbar />
