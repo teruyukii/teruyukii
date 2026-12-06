@@ -23,7 +23,7 @@
 			<NavMenuItem href="/hello">journals</NavMenuItem>
 			<NavMenuItem href="/hello">memo</NavMenuItem>
 			<NavMenuItem href="/hello">photos</NavMenuItem>
-			<NavMenuItem href="/hello">about me</NavMenuItem>
+			<NavMenuItem href="/about">about me</NavMenuItem>
 		</div>
 		<div
 			class="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-white to-transparent"

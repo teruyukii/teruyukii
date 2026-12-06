@@ -15,6 +15,10 @@
 {#if env.PUBLIC_MAINTENANCE_PAGE === 'true'}
 	<MaintenancePage />
 {:else}
-	<Navbar />
-	{@render children()}
+	<div class="flex min-h-dvh flex-col">
+		<Navbar />
+		<main class="mx-auto flex w-full max-w-md flex-1 flex-col px-4 py-4 font-sans sm:px-8 sm:py-8">
+			{@render children()}
+		</main>
+	</div>
 {/if}
