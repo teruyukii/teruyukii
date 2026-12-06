@@ -13,4 +13,7 @@
 	.nav-menu-items {
 		@apply flex shrink-0 rounded-lg px-2 pt-1 pb-1.5 duration-200 hover:bg-gray-700/5;
 	}
+	.generics-button-main {
+		@apply flex shrink-0 rounded-full px-2 pt-1 pb-1.5 duration-200 hover:bg-gray-700/5;
+	}
 }

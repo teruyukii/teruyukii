@@ -1,8 +1,16 @@
+<script lang="ts">
+	import GithubMark from '$lib/assets/icons/GithubMark.svelte';
+</script>
+
 <div class="flex flex-1 flex-col gap-8">
 	<header class="flex flex-col gap-3">
 		<div>
 			<h1 class="text-lg font-semibold tracking-tight text-neutral-900">Teruyuki Saito</h1>
 			<p class="text-sm text-neutral-500">Software Developer · Bangkok, TH</p>
+			<div class="mt-1 flex items-center gap-1 text-sm text-neutral-600">
+				<GithubMark size="16" />
+				<a href="https://github.com/teruyukii">@teruyukii</a>
+			</div>
 		</div>
 
 		<p class="max-w-prose text-sm leading-relaxed text-neutral-600">
