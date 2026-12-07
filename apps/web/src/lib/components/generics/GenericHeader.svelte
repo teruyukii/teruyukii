@@ -5,8 +5,8 @@
 	interface Props extends HTMLAnchorAttributes {
 		title: string;
 		subTitle: string;
-		description: string;
-		children: Snippet;
+		description?: string;
+		children?: Snippet;
 	}
 
 	let { title, subTitle, description, children, class: className }: Props = $props();
@@ -19,7 +19,7 @@
 		</h1>
 		<p class="text-sm text-neutral-500">{subTitle}</p>
 		<!-- Add custom elements -->
-		{@render children()}
+		{@render children?.()}
 	</div>
 
 	<p class="max-w-prose text-sm leading-relaxed text-neutral-600">
