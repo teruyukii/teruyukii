@@ -1,0 +1,27 @@
+[
+	{
+		"year": 2026,
+		"items": [
+			{
+				"organization": "WISE Mentorship",
+				"role": "Software Developer Member",
+				"period": "October – Current"
+			},
+			{
+				"organization": "Skooldio Tech",
+				"role": "Software Developer Intern",
+				"period": "June – July"
+			}
+		]
+	},
+	{
+		"year": 2025,
+		"items": [
+			{
+				"organization": "Student Government of Chulalongkorn University",
+				"role": "Frontend Developer",
+				"period": "May – July"
+			}
+		]
+	}
+]

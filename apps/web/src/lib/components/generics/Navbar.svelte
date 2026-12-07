@@ -1,7 +1,7 @@
 <script lang="ts">
 	import '$lib/styles/global.css';
 	import favicon from '$lib/assets/favicon.svg';
-	import NavMenuItem from './Navbar/NavMenuItem.svelte';
+	import NavbarMenuItem from './NavbarMenuItem.svelte';
 </script>
 
 <nav class="sticky top-0 z-50 flex flex-col items-center justify-center bg-white font-sans">
@@ -12,11 +12,11 @@
 	</div>
 	<div class="relative w-full max-w-md overflow-hidden pb-2 pl-2 text-sm sm:pr-8 sm:pb-2 sm:pl-6">
 		<div class="flex w-full max-w-md scrollbar-none items-center justify-start overflow-x-auto">
-			<NavMenuItem href="/hello">New year</NavMenuItem>
-			<NavMenuItem href="/journals">journals</NavMenuItem>
-			<NavMenuItem href="/notes">notes</NavMenuItem>
-			<NavMenuItem href="/photos">photos</NavMenuItem>
-			<NavMenuItem href="/about">about me</NavMenuItem>
+			<NavbarMenuItem href="/hello">New year</NavbarMenuItem>
+			<NavbarMenuItem href="/journals">journals</NavbarMenuItem>
+			<NavbarMenuItem href="/notes">notes</NavbarMenuItem>
+			<NavbarMenuItem href="/photos">photos</NavbarMenuItem>
+			<NavbarMenuItem href="/about">about me</NavbarMenuItem>
 		</div>
 		<div
 			class="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-white to-transparent"
