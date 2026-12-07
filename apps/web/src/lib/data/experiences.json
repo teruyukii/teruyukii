@@ -1,27 +1,24 @@
 [
 	{
-		"year": 2026,
-		"items": [
-			{
-				"organization": "WISE Mentorship",
-				"role": "Software Developer Member",
-				"period": "October – Current"
-			},
-			{
-				"organization": "Skooldio Tech",
-				"role": "Software Developer Intern",
-				"period": "June – July"
-			}
-		]
+		"organization": "WISE Mentorship",
+		"role": "Software Developer Member",
+		"startDate": "2026-10-01T00:00:00Z",
+		"endDate": null,
+		"createdAt": "2026-12-07T08:57:00Z",
+		"modifiedAt": "2026-12-07T08:57:00Z",
+		"employmentType": "Volunteer",
+		"description": "",
+		"contents": []
 	},
 	{
-		"year": 2025,
-		"items": [
-			{
-				"organization": "Student Government of Chulalongkorn University",
-				"role": "Frontend Developer",
-				"period": "May – July"
-			}
-		]
+		"organization": "Skooldio Tech",
+		"role": "Software Developer Intern",
+		"startDate": "2026-06-01T00:00:00Z",
+		"endDate": "2026-07-31T00:00:00Z",
+		"createdAt": "2026-12-07T08:57:00Z",
+		"modifiedAt": "2026-12-07T08:57:00Z",
+		"employmentType": "Internship",
+		"description": "",
+		"contents": []
 	}
 ]
